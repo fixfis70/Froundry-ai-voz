@@ -1,0 +1,24 @@
+{
+  "name": "foundry-speech",
+  "version": "1.0.0",
+  "description": "Speech AI tools with Azure Cognitive Services and FFmpeg: TTS, STT, and Pronunciation Assessment",
+  "main": "index.js",
+  "scripts": {
+    "generate": "node genera-wav.js",
+    "transcribe": "node leer-wav.js",
+    "detect": "node deteccion.js",
+    "assess": "node pronunciacion.js"
+  },
+  "keywords": [
+    "azure",
+    "speech-to-text",
+    "text-to-speech",
+    "pronunciation-assessment",
+    "ffmpeg"
+  ],
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "microsoft-cognitiveservices-speech-sdk": "^1.53.0"
+  }
+}
